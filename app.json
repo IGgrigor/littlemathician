@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "littlemathician",
+    "name": "Little Mathician",
     "slug": "littlemathician",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,6 +20,21 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      "expo-asset",
+      "expo-font",
+      "expo-splash-screen"
+    ],
+    "scheme": "littlemathician"
   }
 }
